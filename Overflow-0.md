@@ -46,7 +46,8 @@ int main(int argc, char **argv){
 }
 ```
 ## Understand code:
-In vuln( ) , it copy the argv to buf which buf's length is 128
+In vuln( ) , it copy the argv to buf which buf's length is 128.
+
 In the sigsegv_handler function, if there is a sigsegv is handle, this function can be called and print the flag. 
 ## Solution and code:
 if we send a payload bigger than array, overflow the return address, then a sigsegv can appeare. And we can get flag.
