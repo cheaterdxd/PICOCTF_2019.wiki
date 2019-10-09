@@ -1,1 +1,3 @@
 Welcome to the PICOCTF_2019 wiki!
+* [Handy-shellcode](https://github.com/cheaterdxd/PICOCTF_2019/wiki/handy-shellcode-solution)
+* [Practice-run-1](https://github.com/cheaterdxd/PICOCTF_2019/wiki/practice-run-1-solutions)
