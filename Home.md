@@ -7,3 +7,4 @@ Welcome to the PICOCTF_2019 wiki!
 * [Slippery-shellcode](https://github.com/cheaterdxd/PICOCTF_2019/wiki/Slippery-shellcode)
 * [NewOverflow 2](https://github.com/cheaterdxd/PICOCTF_2019/wiki/NewOverflow-2)
 * [Overflow 2](https://github.com/cheaterdxd/PICOCTF_2019/wiki/Overflow-2)
+* [Canary](https://github.com/cheaterdxd/PICOCTF_2019/wiki/CanaRy)
